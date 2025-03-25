@@ -1,4 +1,4 @@
-# Supports up to 8 PWM based servos
+# 8 PWM-based servo outputs
 * 0.1” square pin headers
 * ESC power pass through to servos
 * Controller powered by ESC
