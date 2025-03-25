@@ -8,3 +8,5 @@
 * High efficiency switch mode power supply
 * Reconfigurable to support potentiometer inputs from remote controller
 * 1.92” x 1.66” PCBA area
+
+![image](https://github.com/user-attachments/assets/30e0e682-ad94-4cc1-9559-ccf5da558e14)
