@@ -42,3 +42,5 @@ Analog and GPIO
 * U.FL connector for improved antenna performance
 * Voltage monitors for on board 3.3V supply, ESC, and external battery
 * Reconfigurable to support potentiometer inputs from remote controller
+
+![image](https://github.com/user-attachments/assets/e4560c45-7c73-4f5f-9652-6f0714a5e9ce)
